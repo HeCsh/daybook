@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-28T23:43:48.627Z",
+ "updated": "2026-11-29T16:58:30.107Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Nov 28, 2026",
+   "asOf": "Nov 29, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 3,
@@ -295,7 +295,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-11-28T23:43:48.627Z"
+   "updated": "2026-11-29T16:58:30.107Z"
   },
   {
    "id": "f1",
@@ -662,7 +662,7 @@
      "sprint": false
     }
    ],
-   "updated": "2026-11-28T23:43:48.627Z"
+   "updated": "2026-11-29T16:58:30.107Z"
   }
  ]
 }
