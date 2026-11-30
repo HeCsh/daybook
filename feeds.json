@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:58:30.107Z",
+ "updated": "2026-11-30T00:24:22.300Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -13,7 +13,7 @@
      {
       "pos": 1,
       "team": "Barcelona",
-      "points": 36
+      "points": 39
      },
      {
       "pos": 2,
@@ -32,7 +32,7 @@
      },
      {
       "pos": 5,
-      "team": "Real Sociedad",
+      "team": "Sevilla",
       "points": 22
      }
     ]
@@ -295,11 +295,11 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-11-29T16:58:30.107Z"
+   "updated": "2026-11-30T00:24:22.300Z"
   },
   {
    "id": "f1",
-   "asOf": "after the Las Vegas GP (Nov 22)",
+   "asOf": "after the Qatar GP (Nov 29)",
    "round": 22,
    "totalRounds": 23,
    "drivers": [
@@ -307,55 +307,55 @@
      "pos": 1,
      "name": "Andrea Kimi Antonelli",
      "team": "Mercedes",
-     "points": 402
+     "points": 427
     },
     {
      "pos": 2,
      "name": "Max Verstappen",
      "team": "Red Bull Racing",
-     "points": 304
+     "points": 316
     },
     {
      "pos": 3,
-     "name": "Lewis Hamilton",
-     "team": "Ferrari",
-     "points": 267
+     "name": "George Russell",
+     "team": "Mercedes",
+     "points": 282
     },
     {
      "pos": 4,
-     "name": "George Russell",
-     "team": "Mercedes",
-     "points": 264
+     "name": "Lewis Hamilton",
+     "team": "Ferrari",
+     "points": 275
     },
     {
      "pos": 5,
      "name": "Lando Norris",
      "team": "McLaren",
-     "points": 264
+     "points": 274
     },
     {
      "pos": 6,
      "name": "Charles Leclerc",
      "team": "Ferrari",
-     "points": 250
+     "points": 256
     },
     {
      "pos": 7,
      "name": "Oscar Piastri",
      "team": "McLaren",
-     "points": 167
+     "points": 182
     },
     {
      "pos": 8,
      "name": "Isack Hadjar",
      "team": "Red Bull Racing",
-     "points": 122
+     "points": 126
     },
     {
      "pos": 9,
      "name": "Liam Lawson",
      "team": "Racing Bulls",
-     "points": 89
+     "points": 91
     },
     {
      "pos": 10,
@@ -385,7 +385,7 @@
      "pos": 14,
      "name": "Gabriel Bortoleto",
      "team": "Audi",
-     "points": 14
+     "points": 15
     },
     {
      "pos": 15,
@@ -458,27 +458,27 @@
     {
      "pos": 1,
      "team": "Mercedes",
-     "points": 666
+     "points": 709
     },
     {
      "pos": 2,
      "team": "Ferrari",
-     "points": 517
+     "points": 531
     },
     {
      "pos": 3,
      "team": "Red Bull Racing",
-     "points": 440
+     "points": 456
     },
     {
      "pos": 4,
      "team": "McLaren",
-     "points": 431
+     "points": 456
     },
     {
      "pos": 5,
      "team": "Racing Bulls",
-     "points": 114
+     "points": 116
     },
     {
      "pos": 6,
@@ -493,7 +493,7 @@
     {
      "pos": 8,
      "team": "Audi",
-     "points": 28
+     "points": 29
     },
     {
      "pos": 9,
@@ -512,11 +512,11 @@
     }
    ],
    "lastRace": {
-    "name": "Las Vegas Grand Prix",
-    "date": "2026-11-22",
+    "name": "Qatar Grand Prix",
+    "date": "2026-11-29",
     "podium": [
-     "Max Verstappen · Red Bull Racing",
-     "Lando Norris · McLaren",
+     "Andrea Kimi Antonelli · Mercedes",
+     "George Russell · Mercedes",
      "Oscar Piastri · McLaren"
     ]
    },
@@ -646,15 +646,15 @@
      "name": "Las Vegas Grand Prix",
      "place": "Las Vegas Strip Street Circuit, Las Vegas",
      "sprint": false
-    }
-   ],
-   "upcoming": [
+    },
     {
      "date": "2026-11-29",
      "name": "Qatar Grand Prix",
      "place": "Lusail International Circuit, Lusail",
      "sprint": false
-    },
+    }
+   ],
+   "upcoming": [
     {
      "date": "2026-12-06",
      "name": "Abu Dhabi Grand Prix",
@@ -662,7 +662,7 @@
      "sprint": false
     }
    ],
-   "updated": "2026-11-29T16:58:30.107Z"
+   "updated": "2026-11-30T00:24:22.300Z"
   }
  ]
 }
