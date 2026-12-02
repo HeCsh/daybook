@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T22:45:50.743Z",
+ "updated": "2026-12-02T21:41:01.456Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 1, 2026",
+   "asOf": "Dec 2, 2026",
    "coach": "José Mourinho",
    "liga": {
-    "pos": 3,
-    "points": 33,
-    "played": 14,
+    "pos": 2,
+    "points": 36,
+    "played": 15,
     "top5": [
      {
       "pos": 1,
@@ -17,13 +17,13 @@
      },
      {
       "pos": 2,
-      "team": "Atlético Madrid",
-      "points": 34
+      "team": "Real Madrid",
+      "points": 36
      },
      {
       "pos": 3,
-      "team": "Real Madrid",
-      "points": 33
+      "team": "Atlético Madrid",
+      "points": 34
      },
      {
       "pos": 4,
@@ -42,6 +42,15 @@
     "points": 15
    },
    "recent": [
+    {
+     "date": "2026-12-02",
+     "home": "Real Sociedad",
+     "away": "Real Madrid",
+     "hs": 0,
+     "as": 4,
+     "comp": "La Liga",
+     "scorers": "Camavinga 51', Rüdiger 65', Güler 71', Júnior 76'"
+    },
     {
      "date": "2026-11-28",
      "home": "Real Madrid",
@@ -86,25 +95,9 @@
      "as": 3,
      "comp": "Champions League",
      "scorers": "Bellingham 32', Mbappé 78', Valverde 90'+2'"
-    },
-    {
-     "date": "2026-11-01",
-     "home": "Racing Santander",
-     "away": "Real Madrid",
-     "hs": 0,
-     "as": 3,
-     "comp": "La Liga",
-     "scorers": "Mbappé 11' pen, Bellingham 21', Diomande 36'"
     }
    ],
    "upcoming": [
-    {
-     "date": "2026-12-02",
-     "time": "10:00 PT",
-     "home": "Real Sociedad",
-     "away": "Real Madrid",
-     "comp": "La Liga"
-    },
     {
      "date": "2026-12-06",
      "time": "07:15 PT",
@@ -295,7 +288,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-01T22:45:50.743Z"
+   "updated": "2026-12-02T21:41:01.456Z"
   },
   {
    "id": "f1",
@@ -662,7 +655,7 @@
      "sprint": false
     }
    ],
-   "updated": "2026-12-01T22:45:50.743Z"
+   "updated": "2026-12-02T21:41:01.456Z"
   }
  ]
 }
