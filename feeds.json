@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T21:41:01.456Z",
+ "updated": "2026-12-03T21:35:19.968Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 2, 2026",
+   "asOf": "Dec 3, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
@@ -13,7 +13,7 @@
      {
       "pos": 1,
       "team": "Barcelona",
-      "points": 39
+      "points": 42
      },
      {
       "pos": 2,
@@ -288,7 +288,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-02T21:41:01.456Z"
+   "updated": "2026-12-03T21:35:19.968Z"
   },
   {
    "id": "f1",
@@ -655,7 +655,7 @@
      "sprint": false
     }
    ],
-   "updated": "2026-12-02T21:41:01.456Z"
+   "updated": "2026-12-03T21:35:19.968Z"
   }
  ]
 }
