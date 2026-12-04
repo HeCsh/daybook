@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:05:07.813Z",
+ "updated": "2026-12-04T20:56:49.804Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -118,6 +118,13 @@
      "home": "Real Madrid",
      "away": "Osasuna",
      "comp": "La Liga"
+    },
+    {
+     "date": "2026-12-16",
+     "time": "",
+     "home": "Real Ávila",
+     "away": "Real Madrid",
+     "comp": "Copa del Rey"
     },
     {
      "date": "2026-12-20",
@@ -288,7 +295,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-04T11:05:07.813Z"
+   "updated": "2026-12-04T20:56:49.804Z"
   },
   {
    "id": "f1",
@@ -655,7 +662,7 @@
      "sprint": false
     }
    ],
-   "updated": "2026-12-04T11:05:07.813Z"
+   "updated": "2026-12-04T20:56:49.804Z"
   }
  ]
 }
