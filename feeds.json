@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T20:56:49.804Z",
+ "updated": "2026-12-05T13:27:10.193Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 4, 2026",
+   "asOf": "Dec 5, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
@@ -135,7 +135,7 @@
     },
     {
      "date": "2027-01-03",
-     "time": "",
+     "time": "07:15 PT",
      "home": "Real Madrid",
      "away": "Getafe",
      "comp": "La Liga"
@@ -295,7 +295,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-04T20:56:49.804Z"
+   "updated": "2026-12-05T13:27:10.193Z"
   },
   {
    "id": "f1",
@@ -662,7 +662,7 @@
      "sprint": false
     }
    ],
-   "updated": "2026-12-04T20:56:49.804Z"
+   "updated": "2026-12-05T13:27:10.193Z"
   }
  ]
 }
