@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:37:53.759Z",
+ "updated": "2026-12-06T21:55:26.617Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -7,8 +7,8 @@
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
-    "points": 36,
-    "played": 15,
+    "points": 37,
+    "played": 16,
     "top5": [
      {
       "pos": 1,
@@ -18,7 +18,7 @@
      {
       "pos": 2,
       "team": "Real Madrid",
-      "points": 36
+      "points": 37
      },
      {
       "pos": 3,
@@ -42,6 +42,15 @@
     "points": 15
    },
    "recent": [
+    {
+     "date": "2026-12-06",
+     "home": "Athletic Club",
+     "away": "Real Madrid",
+     "hs": 1,
+     "as": 1,
+     "comp": "La Liga",
+     "scorers": "Huijsen 56'"
+    },
     {
      "date": "2026-12-02",
      "home": "Real Sociedad",
@@ -86,25 +95,9 @@
      "as": 3,
      "comp": "La Liga",
      "scorers": "Valverde 28', Güler 36', Mbappé 75'"
-    },
-    {
-     "date": "2026-11-04",
-     "home": "AEK Athens",
-     "away": "Real Madrid",
-     "hs": 2,
-     "as": 3,
-     "comp": "Champions League",
-     "scorers": "Bellingham 32', Mbappé 78', Valverde 90'+2'"
     }
    ],
    "upcoming": [
-    {
-     "date": "2026-12-06",
-     "time": "07:15 PT",
-     "home": "Athletic Club",
-     "away": "Real Madrid",
-     "comp": "La Liga"
-    },
     {
      "date": "2026-12-09",
      "time": "12:00 PT",
@@ -295,11 +288,11 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-06T13:37:53.759Z"
+   "updated": "2026-12-06T21:55:26.617Z"
   },
   {
    "id": "f1",
-   "asOf": "after the Qatar GP (Nov 29)",
+   "asOf": "after the Abu Dhabi GP (Dec 6)",
    "round": 23,
    "totalRounds": 23,
    "drivers": [
@@ -307,49 +300,49 @@
      "pos": 1,
      "name": "Andrea Kimi Antonelli",
      "team": "Mercedes",
-     "points": 427
+     "points": 442
     },
     {
      "pos": 2,
      "name": "Max Verstappen",
      "team": "Red Bull Racing",
-     "points": 316
+     "points": 341
     },
     {
      "pos": 3,
      "name": "George Russell",
      "team": "Mercedes",
-     "points": 282
+     "points": 292
     },
     {
      "pos": 4,
-     "name": "Lewis Hamilton",
-     "team": "Ferrari",
-     "points": 275
+     "name": "Lando Norris",
+     "team": "McLaren",
+     "points": 286
     },
     {
      "pos": 5,
-     "name": "Lando Norris",
-     "team": "McLaren",
-     "points": 274
+     "name": "Lewis Hamilton",
+     "team": "Ferrari",
+     "points": 283
     },
     {
      "pos": 6,
      "name": "Charles Leclerc",
      "team": "Ferrari",
-     "points": 256
+     "points": 262
     },
     {
      "pos": 7,
      "name": "Oscar Piastri",
      "team": "McLaren",
-     "points": 182
+     "points": 200
     },
     {
      "pos": 8,
      "name": "Isack Hadjar",
      "team": "Red Bull Racing",
-     "points": 126
+     "points": 130
     },
     {
      "pos": 9,
@@ -361,7 +354,7 @@
      "pos": 10,
      "name": "Pierre Gasly",
      "team": "Alpine",
-     "points": 52
+     "points": 54
     },
     {
      "pos": 11,
@@ -379,7 +372,7 @@
      "pos": 13,
      "name": "Oliver Bearman",
      "team": "Haas",
-     "points": 23
+     "points": 24
     },
     {
      "pos": 14,
@@ -458,22 +451,22 @@
     {
      "pos": 1,
      "team": "Mercedes",
-     "points": 709
+     "points": 734
     },
     {
      "pos": 2,
      "team": "Ferrari",
-     "points": 531
+     "points": 545
     },
     {
      "pos": 3,
-     "team": "Red Bull Racing",
-     "points": 456
+     "team": "McLaren",
+     "points": 486
     },
     {
      "pos": 4,
-     "team": "McLaren",
-     "points": 456
+     "team": "Red Bull Racing",
+     "points": 485
     },
     {
      "pos": 5,
@@ -483,12 +476,12 @@
     {
      "pos": 6,
      "team": "Alpine",
-     "points": 87
+     "points": 89
     },
     {
      "pos": 7,
      "team": "Haas",
-     "points": 31
+     "points": 32
     },
     {
      "pos": 8,
@@ -512,12 +505,12 @@
     }
    ],
    "lastRace": {
-    "name": "Qatar Grand Prix",
-    "date": "2026-11-29",
+    "name": "Abu Dhabi Grand Prix",
+    "date": "2026-12-06",
     "podium": [
-     "Andrea Kimi Antonelli · Mercedes",
-     "George Russell · Mercedes",
-     "Oscar Piastri · McLaren"
+     "Max Verstappen · Red Bull Racing",
+     "Oscar Piastri · McLaren",
+     "Andrea Kimi Antonelli · Mercedes"
     ]
    },
    "completed": [
@@ -652,9 +645,7 @@
      "name": "Qatar Grand Prix",
      "place": "Lusail International Circuit, Lusail",
      "sprint": false
-    }
-   ],
-   "upcoming": [
+    },
     {
      "date": "2026-12-06",
      "name": "Abu Dhabi Grand Prix",
@@ -662,7 +653,8 @@
      "sprint": false
     }
    ],
-   "updated": "2026-12-06T13:37:53.759Z"
+   "upcoming": [],
+   "updated": "2026-12-06T21:55:26.617Z"
   }
  ]
 }
