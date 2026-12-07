@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:55:26.617Z",
+ "updated": "2026-12-07T03:33:52.821Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -28,7 +28,7 @@
      {
       "pos": 4,
       "team": "Real Betis",
-      "points": 27
+      "points": 30
      },
      {
       "pos": 5,
@@ -288,7 +288,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-06T21:55:26.617Z"
+   "updated": "2026-12-07T03:33:52.821Z"
   },
   {
    "id": "f1",
@@ -312,13 +312,13 @@
      "pos": 3,
      "name": "George Russell",
      "team": "Mercedes",
-     "points": 292
+     "points": 294
     },
     {
      "pos": 4,
      "name": "Lando Norris",
      "team": "McLaren",
-     "points": 286
+     "points": 284
     },
     {
      "pos": 5,
@@ -451,7 +451,7 @@
     {
      "pos": 1,
      "team": "Mercedes",
-     "points": 734
+     "points": 736
     },
     {
      "pos": 2,
@@ -460,13 +460,13 @@
     },
     {
      "pos": 3,
-     "team": "McLaren",
-     "points": 486
+     "team": "Red Bull Racing",
+     "points": 485
     },
     {
      "pos": 4,
-     "team": "Red Bull Racing",
-     "points": 485
+     "team": "McLaren",
+     "points": 484
     },
     {
      "pos": 5,
@@ -654,7 +654,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-06T21:55:26.617Z"
+   "updated": "2026-12-07T03:33:52.821Z"
   }
  ]
 }
