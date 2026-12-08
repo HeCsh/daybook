@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T05:06:53.688Z",
+ "updated": "2026-12-08T18:40:54.697Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 7, 2026",
+   "asOf": "Dec 8, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
@@ -288,7 +288,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-08T05:06:53.688Z"
+   "updated": "2026-12-08T18:40:54.697Z"
   },
   {
    "id": "f1",
@@ -654,7 +654,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-08T05:06:53.688Z"
+   "updated": "2026-12-08T18:40:54.697Z"
   }
  ]
 }
