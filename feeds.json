@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T21:15:21.149Z",
+ "updated": "2026-12-10T10:28:58.389Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 9, 2026",
+   "asOf": "Dec 10, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
@@ -38,10 +38,19 @@
     ]
    },
    "ucl": {
-    "pos": 2,
-    "points": 15
+    "pos": 1,
+    "points": 18
    },
    "recent": [
+    {
+     "date": "2026-12-09",
+     "home": "Arsenal",
+     "away": "Real Madrid",
+     "hs": 2,
+     "as": 4,
+     "comp": "Champions League",
+     "scorers": "Mbappé 2', 19', Diomande 4', Bellingham 45'+3'"
+    },
     {
      "date": "2026-12-06",
      "home": "Athletic Club",
@@ -86,25 +95,9 @@
      "as": 1,
      "comp": "La Liga",
      "scorers": "Bellingham 66', Espí 85'"
-    },
-    {
-     "date": "2026-11-07",
-     "home": "Valencia",
-     "away": "Real Madrid",
-     "hs": 0,
-     "as": 3,
-     "comp": "La Liga",
-     "scorers": "Valverde 28', Güler 36', Mbappé 75'"
     }
    ],
    "upcoming": [
-    {
-     "date": "2026-12-09",
-     "time": "12:00 PT",
-     "home": "Arsenal",
-     "away": "Real Madrid",
-     "comp": "Champions League"
-    },
     {
      "date": "2026-12-13",
      "time": "12:00 PT",
@@ -288,7 +281,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-09T21:15:21.149Z"
+   "updated": "2026-12-10T10:28:58.389Z"
   },
   {
    "id": "f1",
@@ -654,7 +647,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-09T21:15:21.149Z"
+   "updated": "2026-12-10T10:28:58.389Z"
   }
  ]
 }
