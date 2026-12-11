@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T10:28:58.389Z",
+ "updated": "2026-12-11T23:40:25.431Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 10, 2026",
+   "asOf": "Dec 11, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
@@ -33,7 +33,7 @@
      {
       "pos": 5,
       "team": "Sevilla",
-      "points": 25
+      "points": 26
      }
     ]
    },
@@ -281,7 +281,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-10T10:28:58.389Z"
+   "updated": "2026-12-11T23:40:25.431Z"
   },
   {
    "id": "f1",
@@ -647,7 +647,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-10T10:28:58.389Z"
+   "updated": "2026-12-11T23:40:25.431Z"
   }
  ]
 }
