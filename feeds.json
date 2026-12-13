@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-13T06:28:35.168Z",
+ "updated": "2026-12-13T23:53:03.127Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 12, 2026",
+   "asOf": "Dec 13, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
-    "points": 37,
-    "played": 16,
+    "points": 40,
+    "played": 17,
     "top5": [
      {
       "pos": 1,
@@ -18,12 +18,12 @@
      {
       "pos": 2,
       "team": "Real Madrid",
-      "points": 37
+      "points": 40
      },
      {
       "pos": 3,
       "team": "Atlético Madrid",
-      "points": 34
+      "points": 35
      },
      {
       "pos": 4,
@@ -42,6 +42,15 @@
     "points": 18
    },
    "recent": [
+    {
+     "date": "2026-12-13",
+     "home": "Real Madrid",
+     "away": "Osasuna",
+     "hs": 5,
+     "as": 0,
+     "comp": "La Liga",
+     "scorers": "Mbappé 23' pen, Silva 51', Güler 69', Júnior 77', Espí 87'"
+    },
     {
      "date": "2026-12-09",
      "home": "Arsenal",
@@ -86,25 +95,9 @@
      "as": 1,
      "comp": "Champions League",
      "scorers": "Valverde 50', Bellingham 60', Mbappé 64', 84', Júnior 87'"
-    },
-    {
-     "date": "2026-11-21",
-     "home": "Real Madrid",
-     "away": "Celta Vigo",
-     "hs": 2,
-     "as": 1,
-     "comp": "La Liga",
-     "scorers": "Bellingham 66', Espí 85'"
     }
    ],
    "upcoming": [
-    {
-     "date": "2026-12-13",
-     "time": "12:00 PT",
-     "home": "Real Madrid",
-     "away": "Osasuna",
-     "comp": "La Liga"
-    },
     {
      "date": "2026-12-17",
      "time": "12:00 PT",
@@ -281,7 +274,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-13T06:28:35.168Z"
+   "updated": "2026-12-13T23:53:03.127Z"
   },
   {
    "id": "f1",
@@ -647,7 +640,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-13T06:28:35.168Z"
+   "updated": "2026-12-13T23:53:03.127Z"
   }
  ]
 }
