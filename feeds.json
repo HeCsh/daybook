@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:53:32.111Z",
+ "updated": "2026-12-13T06:28:35.168Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -13,7 +13,7 @@
      {
       "pos": 1,
       "team": "Barcelona",
-      "points": 45
+      "points": 48
      },
      {
       "pos": 2,
@@ -28,7 +28,7 @@
      {
       "pos": 4,
       "team": "Real Betis",
-      "points": 30
+      "points": 31
      },
      {
       "pos": 5,
@@ -281,7 +281,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-12T14:53:32.111Z"
+   "updated": "2026-12-13T06:28:35.168Z"
   },
   {
    "id": "f1",
@@ -647,7 +647,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-12T14:53:32.111Z"
+   "updated": "2026-12-13T06:28:35.168Z"
   }
  ]
 }
