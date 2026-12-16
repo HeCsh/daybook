@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T12:46:26.137Z",
+ "updated": "2026-12-16T18:58:30.600Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Dec 15, 2026",
+   "asOf": "Dec 16, 2026",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
@@ -120,8 +120,8 @@
      "comp": "La Liga"
     },
     {
-     "date": "2027-01-10",
-     "time": "",
+     "date": "2027-01-09",
+     "time": "12:00 PT",
      "home": "Real Madrid",
      "away": "Levante",
      "comp": "La Liga"
@@ -274,7 +274,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-15T12:46:26.137Z"
+   "updated": "2026-12-16T18:58:30.600Z"
   },
   {
    "id": "f1",
@@ -640,7 +640,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-15T12:46:26.137Z"
+   "updated": "2026-12-16T18:58:30.600Z"
   }
  ]
 }
