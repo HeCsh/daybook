@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:32:24.079Z",
+ "updated": "2026-12-17T22:11:56.555Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -42,6 +42,15 @@
     "points": 18
    },
    "recent": [
+    {
+     "date": "2026-12-17",
+     "home": "Real Ávila",
+     "away": "Real Madrid",
+     "hs": 1,
+     "as": 3,
+     "comp": "Copa del Rey",
+     "scorers": "Dumfries 5', Espí 63', Júnior 74', Lunin (og) 90'+1'"
+    },
     {
      "date": "2026-12-13",
      "home": "Real Madrid",
@@ -86,25 +95,9 @@
      "as": 2,
      "comp": "La Liga",
      "scorers": "Mbappé 69'"
-    },
-    {
-     "date": "2026-11-24",
-     "home": "Real Madrid",
-     "away": "PSV Eindhoven",
-     "hs": 5,
-     "as": 1,
-     "comp": "Champions League",
-     "scorers": "Valverde 50', Bellingham 60', Mbappé 64', 84', Júnior 87'"
     }
    ],
    "upcoming": [
-    {
-     "date": "2026-12-17",
-     "time": "12:00 PT",
-     "home": "Real Ávila",
-     "away": "Real Madrid",
-     "comp": "Copa del Rey"
-    },
     {
      "date": "2026-12-20",
      "time": "12:00 PT",
@@ -274,7 +267,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-17T08:32:24.079Z"
+   "updated": "2026-12-17T22:11:56.555Z"
   },
   {
    "id": "f1",
@@ -640,7 +633,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-17T08:32:24.079Z"
+   "updated": "2026-12-17T22:11:56.555Z"
   }
  ]
 }
