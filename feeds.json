@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:24:55.861Z",
+ "updated": "2026-12-18T16:19:52.091Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -111,6 +111,13 @@
      "home": "Real Madrid",
      "away": "Getafe",
      "comp": "La Liga"
+    },
+    {
+     "date": "2027-01-06",
+     "time": "",
+     "home": "CE Europa",
+     "away": "Real Madrid",
+     "comp": "Copa del Rey"
     },
     {
      "date": "2027-01-09",
@@ -267,7 +274,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-18T08:24:55.861Z"
+   "updated": "2026-12-18T16:19:52.091Z"
   },
   {
    "id": "f1",
@@ -633,7 +640,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-18T08:24:55.861Z"
+   "updated": "2026-12-18T16:19:52.091Z"
   }
  ]
 }
