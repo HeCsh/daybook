@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:32:36.703Z",
+ "updated": "2026-12-20T23:38:54.913Z",
  "feeds": [
   {
    "id": "realmadrid",
@@ -7,8 +7,8 @@
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
-    "points": 40,
-    "played": 17,
+    "points": 43,
+    "played": 18,
     "top5": [
      {
       "pos": 1,
@@ -18,7 +18,7 @@
      {
       "pos": 2,
       "team": "Real Madrid",
-      "points": 40
+      "points": 43
      },
      {
       "pos": 3,
@@ -42,6 +42,15 @@
     "points": 18
    },
    "recent": [
+    {
+     "date": "2026-12-20",
+     "home": "Deportivo",
+     "away": "Real Madrid",
+     "hs": 0,
+     "as": 3,
+     "comp": "La Liga",
+     "scorers": "Mbappé 20' pen, 65', Bellingham 78'"
+    },
     {
      "date": "2026-12-17",
      "home": "Real Ávila",
@@ -86,25 +95,9 @@
      "as": 4,
      "comp": "La Liga",
      "scorers": "Camavinga 51', Rüdiger 65', Güler 71', Júnior 76'"
-    },
-    {
-     "date": "2026-11-28",
-     "home": "Real Madrid",
-     "away": "Alavés",
-     "hs": 1,
-     "as": 2,
-     "comp": "La Liga",
-     "scorers": "Mbappé 69'"
     }
    ],
    "upcoming": [
-    {
-     "date": "2026-12-20",
-     "time": "12:00 PT",
-     "home": "Deportivo",
-     "away": "Real Madrid",
-     "comp": "La Liga"
-    },
     {
      "date": "2027-01-03",
      "time": "07:15 PT",
@@ -274,7 +267,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2026-12-20T18:32:36.703Z"
+   "updated": "2026-12-20T23:38:54.913Z"
   },
   {
    "id": "f1",
@@ -640,7 +633,7 @@
     }
    ],
    "upcoming": [],
-   "updated": "2026-12-20T18:32:36.703Z"
+   "updated": "2026-12-20T23:38:54.913Z"
   }
  ]
 }
