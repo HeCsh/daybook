@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T16:46:15.080Z",
+ "updated": "2027-01-02T15:26:01.306Z",
  "feeds": [
   {
    "id": "realmadrid",
-   "asOf": "Jan 1, 2027",
+   "asOf": "Jan 2, 2027",
    "coach": "José Mourinho",
    "liga": {
     "pos": 2,
@@ -23,7 +23,7 @@
      {
       "pos": 3,
       "team": "Atlético Madrid",
-      "points": 38
+      "points": 41
      },
      {
       "pos": 4,
@@ -267,7 +267,7 @@
      "comp": "La Liga"
     }
    ],
-   "updated": "2027-01-01T16:46:15.080Z"
+   "updated": "2027-01-02T15:26:01.306Z"
   },
   {
    "id": "f1",
